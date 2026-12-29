@@ -2,6 +2,8 @@
 
 # Altworthy MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-robertkeus-altworthy-mcp-3b30e5fa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-robertkeus-altworthy-mcp-3b30e5fa)
+
 Find alternatives to Big Tech apps and check who owns them. Altworthy gives your assistant a source and a date for each fact it can verify. You can compare up to four products and see what is still unknown.
 
 [Try the directory](https://altworthy.com) · [Tool reference](https://altworthy.com/agents) · [Claude directory](https://claude.ai/directory/altworthy) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.altworthy%2Fdirectory/versions/latest)
