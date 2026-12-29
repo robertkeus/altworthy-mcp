@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "altworthy": {
+      "type": "http",
+      "url": "https://altworthy.com/mcp"
+    }
+  }
+}

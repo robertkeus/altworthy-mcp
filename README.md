@@ -1,0 +1,64 @@
+<img src="icon-512.png" width="56" alt="Altworthy">
+
+# Altworthy MCP server
+
+Find alternatives to Big Tech apps and check who owns them. Altworthy gives your assistant a source and a date for each fact it can verify. You can compare up to four products and see what is still unknown.
+
+[Try the directory](https://altworthy.com) · [Tool reference](https://altworthy.com/agents) · [Claude directory](https://claude.ai/directory/altworthy) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.altworthy%2Fdirectory/versions/latest)
+
+## Connect
+
+Use **https://altworthy.com/mcp** with Streamable HTTP. Altworthy hosts the server. Lookups are free and need no account or API key. The daily allowance is 1,000 products per person or address.
+
+This repository contains the official connection guide, client settings and registry manifest. The service runs on Altworthy’s infrastructure. There is no local server to build.
+
+### Claude Code
+
+```sh
+claude mcp add --transport http altworthy https://altworthy.com/mcp
+```
+
+### Codex
+
+```sh
+codex mcp add altworthy --url https://altworthy.com/mcp
+```
+
+If you prefer editing the configuration, merge [this TOML section](examples/codex.toml) into your Codex config.
+
+### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/robertkeus/altworthy-mcp
+```
+
+The [extension manifest](gemini-extension.json) connects directly to the hosted service.
+
+### VS Code and other MCP clients
+
+For VS Code, merge [the server entry](examples/vscode-mcp.json) into the `servers` object in `.vscode/mcp.json`. Clients that use `mcpServers` and an HTTP transport can use [this example](examples/mcp.json). Preserve any existing servers. If your client asks for a URL, paste the endpoint above.
+
+## Try it
+
+- “Find three Gmail alternatives with a free plan from companies based in Europe. Link to the evidence.”
+- “Compare Proton Mail and Tuta on ownership, price and licensing. Tell me which facts are unknown.”
+- “Who owns Signal? Show me the source and when you checked it.”
+
+A company’s location tells you where the company is based. Check its hosting terms separately for data residency.
+
+## Tools and permissions
+
+| Task | Tools |
+| --- | --- |
+| Find alternatives and filter results | `find_alternatives`, `search_products`, `list_options` |
+| Verify ownership and compare products | `get_owner`, `get_product`, `compare_products` |
+| Browse products, companies and facts due for review | `list_products`, `list_companies`, `get_company`, `list_work` |
+| Submit a product, check a submission or suggest a correction | `submit_product`, `get_submission`, `propose_change` |
+
+Only the last row requires OAuth. Connect to `https://altworthy.com/mcp/add` if your client needs to request sign-in at connection time for these actions. Review submissions before authorizing them.
+
+## Test a connection
+
+List the tools, then call `get_owner` with `{"product":"signal"}`. The response includes the company and dated sources. To test alternatives, call `find_alternatives` with `{"app":"gmail","limit":3}`.
+
+[Plain-text reference](https://altworthy.com/agents.md) · [Registry manifest](server.json) · [hello@altworthy.com](mailto:hello@altworthy.com)

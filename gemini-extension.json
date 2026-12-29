@@ -1,0 +1,10 @@
+{
+  "name": "altworthy",
+  "version": "1.0.0",
+  "description": "Find software alternatives, compare products and check ownership with dated sources.",
+  "mcpServers": {
+    "altworthy": {
+      "httpUrl": "https://altworthy.com/mcp"
+    }
+  }
+}
