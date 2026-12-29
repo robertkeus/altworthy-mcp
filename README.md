@@ -57,6 +57,12 @@ A company’s location tells you where the company is based. Check its hosting t
 
 Only the last row requires OAuth. Connect to `https://altworthy.com/mcp/add` if your client needs to request sign-in at connection time for these actions. Review submissions before authorizing them.
 
+## Browser clients
+
+The [MCP endpoint](https://altworthy.com/mcp) supports CORS. Browser clients can send JSON-RPC requests with `POST` from any origin. The endpoint answers `OPTIONS` preflight requests and returns `Access-Control-Allow-Origin: *`.
+
+Omit cookies. The ten public lookup tools need no credentials. For the three signed-in tools, use OAuth and send the access token in the `Authorization` header.
+
 ## Test a connection
 
 List the tools, then call `get_owner` with `{"product":"signal"}`. The response includes the company and dated sources. To test alternatives, call `find_alternatives` with `{"app":"gmail","limit":3}`.
