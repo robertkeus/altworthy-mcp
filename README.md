@@ -4,7 +4,7 @@
 
 Find alternatives to Big Tech apps and check who owns them. Altworthy gives your assistant a source and a date for each fact it can verify. You can compare up to four products and see what is still unknown.
 
-[Try the directory](https://altworthy.com) · [Tool reference](https://altworthy.com/agents) · [Claude directory](https://claude.ai/directory/altworthy) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.altworthy%2Fdirectory/versions/latest)
+[Try the directory](https://altworthy.com) · [Screenshots](screenshots/) · [Tool reference](https://altworthy.com/agents) · [Claude directory](https://claude.ai/directory/altworthy) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.altworthy%2Fdirectory/versions/latest)
 
 ## Connect
 
