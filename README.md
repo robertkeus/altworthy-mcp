@@ -1,10 +1,10 @@
-<img src="icon-512.png" width="56" alt="Altworthy">
+<img src="https://raw.githubusercontent.com/robertkeus/altworthy-mcp/main/icon-512.png" width="56" alt="Altworthy">
 
 # Altworthy MCP server
 
 Find alternatives to Big Tech apps and check who owns them. Altworthy gives your assistant a source and a date for each fact it can verify. You can compare up to four products and see what is still unknown.
 
-[Try the directory](https://altworthy.com) · [Screenshots](screenshots/) · [Tool reference](https://altworthy.com/agents) · [Claude directory](https://claude.ai/directory/altworthy) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.altworthy%2Fdirectory/versions/latest)
+[Try the directory](https://altworthy.com) · [Screenshots](https://github.com/robertkeus/altworthy-mcp/tree/main/screenshots) · [Tool reference](https://altworthy.com/agents) · [Claude directory](https://claude.ai/directory/altworthy) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.altworthy%2Fdirectory/versions/latest)
 
 ## Connect
 
@@ -24,7 +24,7 @@ claude mcp add --transport http altworthy https://altworthy.com/mcp
 codex mcp add altworthy --url https://altworthy.com/mcp
 ```
 
-If you prefer editing the configuration, merge [this TOML section](examples/codex.toml) into your Codex config.
+If you prefer editing the configuration, merge [this TOML section](https://github.com/robertkeus/altworthy-mcp/blob/main/examples/codex.toml) into your Codex config.
 
 ### Gemini CLI
 
@@ -32,11 +32,11 @@ If you prefer editing the configuration, merge [this TOML section](examples/code
 gemini extensions install https://github.com/robertkeus/altworthy-mcp
 ```
 
-The [extension manifest](gemini-extension.json) connects directly to the hosted service.
+The [extension manifest](https://github.com/robertkeus/altworthy-mcp/blob/main/gemini-extension.json) connects directly to the hosted service.
 
 ### VS Code and other MCP clients
 
-For VS Code, merge [the server entry](examples/vscode-mcp.json) into the `servers` object in `.vscode/mcp.json`. Clients that use `mcpServers` and an HTTP transport can use [this example](examples/mcp.json). Preserve any existing servers. If your client asks for a URL, paste the endpoint above.
+For VS Code, merge [the server entry](https://github.com/robertkeus/altworthy-mcp/blob/main/examples/vscode-mcp.json) into the `servers` object in `.vscode/mcp.json`. Clients that use `mcpServers` and an HTTP transport can use [this example](https://github.com/robertkeus/altworthy-mcp/blob/main/examples/mcp.json). Preserve any existing servers. If your client asks for a URL, paste the endpoint above.
 
 ## Try it
 
@@ -67,4 +67,4 @@ Omit cookies. The ten public lookup tools need no credentials. For the three sig
 
 List the tools, then call `get_owner` with `{"product":"signal"}`. The response includes the company and dated sources. To test alternatives, call `find_alternatives` with `{"app":"gmail","limit":3}`.
 
-[Plain-text reference](https://altworthy.com/agents.md) · [Registry manifest](server.json) · [hello@altworthy.com](mailto:hello@altworthy.com)
+[Plain-text reference](https://altworthy.com/agents.md) · [Registry manifest](https://github.com/robertkeus/altworthy-mcp/blob/main/server.json) · [hello@altworthy.com](mailto:hello@altworthy.com)
