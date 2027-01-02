@@ -34,6 +34,14 @@ gemini extensions install https://github.com/robertkeus/altworthy-mcp
 
 The [extension manifest](https://github.com/robertkeus/altworthy-mcp/blob/main/gemini-extension.json) connects directly to the hosted service.
 
+### Kiro
+
+[Add Altworthy to Kiro](https://kiro.dev/launch/mcp/add?name=altworthy&config=%7B%22url%22%3A%22https%3A%2F%2Faltworthy.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D). Review the server address before you confirm. The link leaves automatic tool approval off.
+
+Try asking, “Which alternatives to Google Analytics can I host myself? Compare Matomo and OpenPanel and show me the sources.”
+
+[Privacy policy](https://altworthy.com/privacy) · [Get help](mailto:hello@altworthy.com)
+
 ### VS Code and other MCP clients
 
 For VS Code, merge [the server entry](https://github.com/robertkeus/altworthy-mcp/blob/main/examples/vscode-mcp.json) into the `servers` object in `.vscode/mcp.json`. Clients that use `mcpServers` and an HTTP transport can use [this example](https://github.com/robertkeus/altworthy-mcp/blob/main/examples/mcp.json). Preserve any existing servers. If your client asks for a URL, paste the endpoint above.
